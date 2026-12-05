@@ -11,9 +11,10 @@ import java.sql.SQLException;
 import java.sql.Statement;
 import java.util.Properties;
 
-import org.apache.log4j.Logger;
 import org.h2.api.ErrorCode;
 import org.h2.jdbcx.JdbcConnectionPool;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import com.shesse.jdbcproxy.HaDataSource;
 
@@ -27,7 +28,7 @@ public class DbManager
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = Logger.getLogger(DbManager.class);
+	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
 	
 	/** */
 	private String addresses;

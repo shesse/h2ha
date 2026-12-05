@@ -13,7 +13,8 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
-import org.apache.log4j.Logger;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * 
@@ -25,7 +26,7 @@ public class ProcessUtils
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = Logger.getLogger(ProcessUtils.class);
+	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
 
 
 	// /////////////////////////////////////////////////////////

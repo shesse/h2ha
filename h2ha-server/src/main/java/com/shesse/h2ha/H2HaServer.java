@@ -32,12 +32,13 @@ import java.util.UUID;
 import java.util.concurrent.BlockingQueue;
 import java.util.concurrent.LinkedBlockingQueue;
 
-import org.apache.log4j.Logger;
 import org.h2.store.fs.FilePath;
 import org.h2.tools.RunScript;
 import org.h2.tools.Server;
 import org.h2.tools.Shell;
 import org.h2.tools.SimpleResultSet;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import com.shesse.dbdup.DbDuplicate;
 
@@ -51,7 +52,7 @@ public class H2HaServer
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = Logger.getLogger(H2HaServer.class);
+	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
 
 	/** */
 	private List<String> args;
@@ -245,7 +246,7 @@ public class H2HaServer
 			}
 
 		} catch (Throwable x) {
-			log.fatal("unexpected exception within main thread", x);
+			log.error("unexpected exception within main thread", x);
 			System.exit(1);
 
 		} finally {
@@ -1364,7 +1365,7 @@ public class H2HaServer
 	public void fatalError(FailoverState oldState, Event event, FailoverState newState,
 		Object parameter)
 	{
-		log.fatal("invalid state / event combination: " + oldState + " / " + event);
+		log.error("invalid state / event combination: " + oldState + " / " + event);
 		System.exit(1);
 	}
 

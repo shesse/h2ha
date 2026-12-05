@@ -1,7 +1,11 @@
 /class
 /class-test
 target
+bin
 /src
 /test
 /pom.xml.releaseBackup
 /release.properties
+/.classpath
+/.project
+/.settings/
