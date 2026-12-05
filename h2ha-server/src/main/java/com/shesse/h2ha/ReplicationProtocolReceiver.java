@@ -13,7 +13,8 @@ import java.io.ObjectInputStream;
 import java.net.Socket;
 import java.net.SocketException;
 
-import org.apache.log4j.Logger;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * 
@@ -26,7 +27,7 @@ public class ReplicationProtocolReceiver
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = Logger.getLogger(ReplicationProtocolReceiver.class);
+	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
 
 	/** */
 	private ReplicationProtocolInstance sender;
@@ -85,7 +86,7 @@ public class ReplicationProtocolReceiver
 		} catch (EOFException x) {
 
 		} catch (Throwable x) {
-			log.fatal(instanceName + ": unexpected error within replication client receiver", x);
+			log.error(instanceName + ": unexpected error within replication client receiver", x);
 
 		} finally {
 			log.info(instanceName + ": got end of connection");

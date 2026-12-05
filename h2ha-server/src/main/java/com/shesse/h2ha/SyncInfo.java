@@ -6,7 +6,8 @@
 
 package com.shesse.h2ha;
 
-import org.apache.log4j.Logger;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * 
@@ -18,7 +19,7 @@ public class SyncInfo
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = Logger.getLogger(SyncInfo.class);
+	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
 
 	/** */
 	private FilePathHa filePath;

@@ -18,8 +18,9 @@ import java.util.HashSet;
 import java.util.Map;
 import java.util.Set;
 
-import org.apache.log4j.Logger;
 import org.h2.store.fs.FilePath;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import com.shesse.h2ha.H2HaServer.FailoverState;
 
@@ -35,7 +36,7 @@ public abstract class ServerSideProtocolInstance
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = Logger.getLogger(ServerSideProtocolInstance.class);
+	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
 
 	/** */
 	protected H2HaServer haServer;

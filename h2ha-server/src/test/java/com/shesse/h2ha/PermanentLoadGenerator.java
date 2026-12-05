@@ -10,14 +10,12 @@ import java.io.IOException;
 import java.sql.SQLException;
 import java.util.Random;
 
-import org.apache.log4j.Appender;
-import org.apache.log4j.AppenderSkeleton;
-import org.apache.log4j.Level;
-import org.apache.log4j.Logger;
 import org.h2.api.ErrorCode;
 import org.junit.After;
 import org.junit.Before;
 import org.junit.Test;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * 
@@ -30,7 +28,7 @@ public class PermanentLoadGenerator
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	static private Logger log = Logger.getLogger(PermanentLoadGenerator.class);
+	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
 
 	/** */
 	private Random rnd = new Random();
@@ -58,10 +56,7 @@ public class PermanentLoadGenerator
 		log.info("######################################################################");
 		log.info("######################################################################");
 		log.info("setting up");
-		Appender a = Logger.getRootLogger().getAppender("STDERR");
-		if (a instanceof AppenderSkeleton) {
-			((AppenderSkeleton)a).setThreshold(Level.DEBUG);
-		}
+		setAppenderThreshold("STDERR", org.apache.logging.log4j.Level.DEBUG);
 		log.info("######################################################################");
 		log.info("######################################################################");
 		log.info("setting up");

@@ -15,7 +15,8 @@ import java.util.Date;
 import java.util.HashSet;
 import java.util.Set;
 
-import org.apache.log4j.Logger;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  *
@@ -27,7 +28,7 @@ public class FileUtils
     // Class Members
     // /////////////////////////////////////////////////////////
     /** */
-    private static Logger log = Logger.getLogger(FileUtils.class);
+	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
     
 
     // /////////////////////////////////////////////////////////

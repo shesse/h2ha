@@ -8,7 +8,8 @@ package com.shesse.h2ha;
 
 import java.io.Serializable;
 
-import org.apache.log4j.Logger;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * 
@@ -21,7 +22,7 @@ public abstract class ReplicationMessage
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = Logger.getLogger(ReplicationMessage.class);
+	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
 
 	/**
      * 
