@@ -17,7 +17,8 @@ import java.util.List;
 
 import javax.net.ServerSocketFactory;
 
-import org.apache.log4j.Logger;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * Listens for incoming control connections from other replicas. It creates a
@@ -32,7 +33,7 @@ public class ReplicationServer
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = Logger.getLogger(ReplicationServer.class);
+	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
 
 	/** */
 	private H2HaServer haServer;

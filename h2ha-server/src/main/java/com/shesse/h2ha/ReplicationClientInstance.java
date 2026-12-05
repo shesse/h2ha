@@ -14,8 +14,9 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.Set;
 
-import org.apache.log4j.Logger;
 import org.h2.store.fs.FilePath;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import com.shesse.h2ha.H2HaServer.Event;
 import com.shesse.h2ha.H2HaServer.FailoverState;
@@ -36,7 +37,7 @@ public class ReplicationClientInstance
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = Logger.getLogger(ReplicationClientInstance.class);
+	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
 
 	/** */
 	private String peerHost = "replication-peer";
@@ -149,7 +150,7 @@ public class ReplicationClientInstance
 				}
 			}
 		} catch (Throwable x) {
-			log.fatal("unexpected exception within HA client thread", x);
+			log.error("unexpected exception within HA client thread", x);
 			System.exit(1);
 		}
 	}
