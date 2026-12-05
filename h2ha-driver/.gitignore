@@ -1,4 +1,5 @@
 target
+bin
 src/main/resources
 src/test/resources
 pom.xml.releaseBackup

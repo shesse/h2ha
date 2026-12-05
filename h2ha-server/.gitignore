@@ -1,6 +1,8 @@
 target
+bin
 h2hatest
 pom.xml.releaseBackup
 /.classpath
 /.project
 /.settings/
+/.factorypath
