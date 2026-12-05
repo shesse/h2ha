@@ -12,7 +12,8 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.sql.Statement;
 
-import org.apache.log4j.Logger;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 
 /**
@@ -25,7 +26,7 @@ public class TestTable
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = Logger.getLogger(TestTable.class);
+	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
 
 	/** */
 	private DbManager dbManager;

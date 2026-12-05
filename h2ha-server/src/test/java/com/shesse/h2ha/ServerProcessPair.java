@@ -10,7 +10,8 @@ import java.io.File;
 import java.io.IOException;
 import java.sql.SQLException;
 
-import org.apache.log4j.Logger;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * 
@@ -22,7 +23,7 @@ public class ServerProcessPair
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = Logger.getLogger(ServerProcessPair.class);
+	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
 
 	/** */
 	private static final File dbBaseDir = new File("h2hatest");

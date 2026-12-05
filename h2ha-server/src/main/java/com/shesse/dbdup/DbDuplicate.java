@@ -11,7 +11,10 @@ import java.sql.Statement;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.apache.log4j.Logger;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+import com.shesse.h2ha.ControlCommandClient;
 
 public class DbDuplicate
 {
@@ -19,7 +22,7 @@ public class DbDuplicate
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = Logger.getLogger(DbDuplicate.class);
+	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
 
 
 	// /////////////////////////////////////////////////////////
@@ -48,7 +51,7 @@ public class DbDuplicate
 			System.exit(1);
 
 		} catch (Throwable x) {
-			log.fatal("unexpected exception within main thread", x);
+			log.error("unexpected exception within main thread", x);
 			System.exit(1);
 
 		}
@@ -210,7 +213,7 @@ public class DbDuplicate
 		}
 		sb.append(")");
 
-		log.debug(sb);
+		log.debug(sb.toString());
 		PreparedStatement pins = toConn.prepareStatement(sb.toString());
 		int nonCommitedCount = 0;
 		int recordCount = 0;
@@ -389,7 +392,7 @@ public class DbDuplicate
 
 		Statement stmnt = toConn.createStatement();
 		try {
-			log.debug(sb);
+			log.debug(sb.toString());
 			stmnt.execute(sb.toString());
 		} finally {
 			stmnt.close();
@@ -475,7 +478,7 @@ public class DbDuplicate
 
 		Statement stmnt = toConn.createStatement();
 		try {
-			log.debug(sb);
+			log.debug(sb.toString());
 			stmnt.execute(sb.toString());
 		} finally {
 			stmnt.close();
@@ -525,7 +528,7 @@ public class DbDuplicate
 
 		Statement stmnt = toConn.createStatement();
 		try {
-			log.debug(sb);
+			log.debug(sb.toString());
 			stmnt.execute(sb.toString());
 		} finally {
 			stmnt.close();
@@ -624,7 +627,7 @@ public class DbDuplicate
 
 		Statement stmnt = toConn.createStatement();
 		try {
-			log.debug(sb);
+			log.debug(sb.toString());
 			stmnt.execute(sb.toString());
 		} finally {
 			stmnt.close();

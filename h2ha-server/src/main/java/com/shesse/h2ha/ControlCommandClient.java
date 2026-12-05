@@ -9,7 +9,8 @@ package com.shesse.h2ha;
 import java.io.IOException;
 import java.sql.SQLException;
 
-import org.apache.log4j.Logger;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 
 /**
@@ -25,7 +26,7 @@ public class ControlCommandClient
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = Logger.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
 
 	// /////////////////////////////////////////////////////////
 	// Constructors

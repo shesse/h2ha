@@ -20,9 +20,10 @@ import java.sql.SQLException;
 import java.sql.Statement;
 import java.util.logging.LogManager;
 
-import org.apache.log4j.Logger;
 import org.junit.AfterClass;
 import org.junit.BeforeClass;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * 
@@ -34,7 +35,7 @@ public class TestGroupBase
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	static private Logger log = Logger.getLogger(FailoverTests.class);
+	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
 
 	/** */
 	protected ServerProcessPair servers;

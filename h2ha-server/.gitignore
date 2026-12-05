@@ -1,3 +1,6 @@
 target
 h2hatest
 pom.xml.releaseBackup
+/.classpath
+/.project
+/.settings/

@@ -27,7 +27,8 @@ import java.util.concurrent.TimeUnit;
 
 import javax.net.SocketFactory;
 
-import org.apache.log4j.Logger;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import com.shesse.h2ha.H2HaServer.FailoverState;
 
@@ -44,7 +45,7 @@ public abstract class ReplicationProtocolInstance
 	// /////////////////////////////////////////////////////////
 
 	/** */
-	private static Logger log = Logger.getLogger(ReplicationProtocolInstance.class);
+	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
 
 	/** */
 	protected String instanceName;

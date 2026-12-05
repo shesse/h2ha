@@ -11,8 +11,9 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 import java.sql.Statement;
 
-import org.apache.log4j.Logger;
 import org.h2.tools.Server;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 
 /**
@@ -25,7 +26,7 @@ public class UpdateTable
     // Class Members
     // /////////////////////////////////////////////////////////
     /** */
-    private static Logger log = Logger.getLogger(UpdateTable.class);
+	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
 
     /** */
     @SuppressWarnings("unused")
