@@ -5,3 +5,5 @@ target
 /test
 /pom.xml.releaseBackup
 /release.properties
+/.classpath
+/.settings/
