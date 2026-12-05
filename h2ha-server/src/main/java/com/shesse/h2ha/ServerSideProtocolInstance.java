@@ -36,7 +36,7 @@ public abstract class ServerSideProtocolInstance
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(ServerSideProtocolInstance.class);
 
 	/** */
 	protected H2HaServer haServer;

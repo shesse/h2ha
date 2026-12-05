@@ -37,7 +37,7 @@ public class ReplicationClientInstance
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(ReplicationClientInstance.class);
 
 	/** */
 	private String peerHost = "replication-peer";

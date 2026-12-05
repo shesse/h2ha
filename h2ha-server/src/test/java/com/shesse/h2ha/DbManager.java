@@ -28,7 +28,7 @@ public class DbManager
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(DbManager.class);
 	
 	/** */
 	private String addresses;

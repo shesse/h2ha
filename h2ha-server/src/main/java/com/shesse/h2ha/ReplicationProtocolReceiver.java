@@ -27,7 +27,7 @@ public class ReplicationProtocolReceiver
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(ReplicationProtocolReceiver.class);
 
 	/** */
 	private ReplicationProtocolInstance sender;

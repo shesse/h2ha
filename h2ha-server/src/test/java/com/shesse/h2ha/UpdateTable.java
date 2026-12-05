@@ -26,7 +26,7 @@ public class UpdateTable
     // Class Members
     // /////////////////////////////////////////////////////////
     /** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(UpdateTable.class);
 
     /** */
     @SuppressWarnings("unused")

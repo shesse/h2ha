@@ -22,7 +22,7 @@ public abstract class ReplicationMessage
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(ReplicationMessage.class);
 
 	/**
      * 

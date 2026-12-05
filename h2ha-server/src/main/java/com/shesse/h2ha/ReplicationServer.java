@@ -33,7 +33,7 @@ public class ReplicationServer
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(ReplicationServer.class);
 
 	/** */
 	private H2HaServer haServer;

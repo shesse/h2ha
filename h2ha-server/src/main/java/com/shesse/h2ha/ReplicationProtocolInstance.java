@@ -45,7 +45,7 @@ public abstract class ReplicationProtocolInstance
 	// /////////////////////////////////////////////////////////
 
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(ReplicationProtocolInstance.class);
 
 	/** */
 	protected String instanceName;

@@ -27,7 +27,7 @@ public class ServerProcess
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(ServerProcess.class);
 
 
 	/** */

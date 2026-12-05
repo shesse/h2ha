@@ -23,7 +23,7 @@ public class ServerProcessPair
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(ServerProcessPair.class);
 
 	/** */
 	private static final File dbBaseDir = new File("h2hatest");

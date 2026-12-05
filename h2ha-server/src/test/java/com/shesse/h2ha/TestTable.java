@@ -26,7 +26,7 @@ public class TestTable
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(TestTable.class);
 
 	/** */
 	private DbManager dbManager;

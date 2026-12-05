@@ -24,7 +24,7 @@ public class FileSystemHa
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(FileSystemHa.class);
 
 	/** */
 	private H2HaServer haServer;

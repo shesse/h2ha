@@ -52,7 +52,7 @@ public class H2HaServer
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(H2HaServer.class);
 
 	/** */
 	private List<String> args;

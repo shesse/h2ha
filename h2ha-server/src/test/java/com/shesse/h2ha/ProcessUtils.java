@@ -26,7 +26,7 @@ public class ProcessUtils
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(ProcessUtils.class);
 
 
 	// /////////////////////////////////////////////////////////

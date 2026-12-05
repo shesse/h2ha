@@ -29,7 +29,7 @@ public class DbLargeSyncTests
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(DbLargeSyncTests.class);
 
 	/** */
 	private Random rnd = new Random();
