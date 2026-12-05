@@ -65,10 +65,7 @@ public class DbLargeSyncTestsPageStore
 	public void setUp()
 		throws SQLException, IOException, InterruptedException
 	{
-//		Appender a = Logger.getRootLogger().getAppender("STDERR");
-//		if (a instanceof AppenderSkeleton) {
-//			((AppenderSkeleton)a).setThreshold(Level.DEBUG);
-//		}
+		setAppenderThreshold("STDERR", org.apache.logging.log4j.Level.DEBUG);
 		dbManager.cleanup();
 		servers.cleanup();
 		servers.start(serverArgs);

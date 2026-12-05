@@ -284,4 +284,39 @@ public class TestGroupBase
 		}
 	}
 
+	/**
+	 * Changes the threshold of an appender of the active Log4j2 configuration
+	 * at runtime, so it only affects the running test JVM. Replacement for
+	 * the Log4j 1.x pattern
+	 * {@code ((AppenderSkeleton) rootLogger.getAppender(name)).setThreshold(level)}.
+	 * <p>
+	 * The log4j-1.2-api bridge maps {@code log4j.appender.X.Threshold} to a
+	 * ThresholdFilter on the Log4j2 appender; this filter is replaced here.
+	 *
+	 * @param appenderName
+	 *            name of the appender as defined in log4j.properties (e.g.
+	 *            "STDERR")
+	 * @param level
+	 *            new threshold
+	 */
+	protected static void setAppenderThreshold(String appenderName, org.apache.logging.log4j.Level level)
+	{
+		org.apache.logging.log4j.core.LoggerContext ctx =
+			(org.apache.logging.log4j.core.LoggerContext) org.apache.logging.log4j.LogManager.getContext(false);
+		org.apache.logging.log4j.core.Appender appender = ctx.getConfiguration().getAppender(appenderName);
+		if (!(appender instanceof org.apache.logging.log4j.core.filter.AbstractFilterable)) {
+			log.warn("cannot set threshold: appender " + appenderName + " not found or not filterable");
+			return;
+		}
+		org.apache.logging.log4j.core.filter.AbstractFilterable filterable =
+			(org.apache.logging.log4j.core.filter.AbstractFilterable) appender;
+		org.apache.logging.log4j.core.Filter old = filterable.getFilter();
+		if (old != null) {
+			filterable.removeFilter(old);
+		}
+		filterable.addFilter(org.apache.logging.log4j.core.filter.ThresholdFilter
+			.createFilter(level, org.apache.logging.log4j.core.Filter.Result.NEUTRAL,
+				org.apache.logging.log4j.core.Filter.Result.DENY));
+	}
+
 }

@@ -56,10 +56,7 @@ public class PermanentLoadGenerator
 		log.info("######################################################################");
 		log.info("######################################################################");
 		log.info("setting up");
-//		Appender a = Logger.getRootLogger().getAppender("STDERR");
-//		if (a instanceof AppenderSkeleton) {
-//			((AppenderSkeleton)a).setThreshold(Level.DEBUG);
-//		}
+		setAppenderThreshold("STDERR", org.apache.logging.log4j.Level.DEBUG);
 		log.info("######################################################################");
 		log.info("######################################################################");
 		log.info("setting up");
