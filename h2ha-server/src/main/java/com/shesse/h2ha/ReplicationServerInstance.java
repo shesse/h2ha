@@ -90,7 +90,7 @@ public class ReplicationServerInstance
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(ReplicationServerInstance.class);
 
 	/** */
 	private Timestamp startTime = new Timestamp(System.currentTimeMillis());

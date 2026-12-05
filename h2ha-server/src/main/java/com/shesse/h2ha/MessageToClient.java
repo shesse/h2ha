@@ -23,7 +23,7 @@ public abstract class MessageToClient
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(MessageToClient.class);
 
 	/**
      * 

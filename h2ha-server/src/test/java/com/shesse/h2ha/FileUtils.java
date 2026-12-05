@@ -28,7 +28,7 @@ public class FileUtils
     // Class Members
     // /////////////////////////////////////////////////////////
     /** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(FileUtils.class);
     
 
     // /////////////////////////////////////////////////////////

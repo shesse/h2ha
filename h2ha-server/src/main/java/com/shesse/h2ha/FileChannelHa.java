@@ -36,7 +36,7 @@ public class FileChannelHa
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(FileChannelHa.class);
 
 	/** */
 	private FileSystemHa fileSystem;

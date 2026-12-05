@@ -29,7 +29,7 @@ public class SingleServerTestsPageStore
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(SingleServerTestsPageStore.class);
 
 	/** */
 	private Random rnd = new Random();

@@ -33,7 +33,7 @@ public class FilePathHa
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(FilePathHa.class);
 
 	/** */
 	private FileSystemHa fileSystem;

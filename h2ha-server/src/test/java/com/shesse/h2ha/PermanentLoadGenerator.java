@@ -28,7 +28,7 @@ public class PermanentLoadGenerator
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(PermanentLoadGenerator.class);
 
 	/** */
 	private Random rnd = new Random();

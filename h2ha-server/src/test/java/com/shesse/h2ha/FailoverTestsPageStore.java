@@ -29,7 +29,7 @@ public class FailoverTestsPageStore
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(FailoverTestsPageStore.class);
 
 	/** */
 	private Random rnd = new Random();

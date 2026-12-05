@@ -14,15 +14,13 @@ import java.util.List;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-import com.shesse.h2ha.ControlCommandClient;
-
 public class DbDuplicate
 {
 	// /////////////////////////////////////////////////////////
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(DbDuplicate.class);
 
 
 	// /////////////////////////////////////////////////////////

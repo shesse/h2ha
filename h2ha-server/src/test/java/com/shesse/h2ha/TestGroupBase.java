@@ -35,7 +35,7 @@ public class TestGroupBase
 	// Class Members
 	// /////////////////////////////////////////////////////////
 	/** */
-	private static Logger log = LoggerFactory.getLogger(ControlCommandClient.class);
+	private static Logger log = LoggerFactory.getLogger(TestGroupBase.class);
 
 	/** */
 	protected ServerProcessPair servers;
