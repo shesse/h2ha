@@ -11,7 +11,7 @@
 	<properties>
 		<h2.version>1.4.193</h2.version>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-		<gpg.skip>true</gpg.skip>
+		<gpg.skip>false</gpg.skip>
 	</properties>
 
 
@@ -97,7 +97,6 @@
 					</execution>
 				</executions>
 			</plugin>
-			<!--
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-javadoc-plugin</artifactId>
@@ -113,11 +112,11 @@
 						</configuration>
 					</execution>
 				</executions>
+				<!--
 				<configuration>
 					<javadocExecutable>${java.home}/bin/javadoc</javadocExecutable>
-				</configuration>
+				</configuration>-->
 			</plugin>
-			-->
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-gpg-plugin</artifactId>
